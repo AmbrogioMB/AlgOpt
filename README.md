@@ -9,8 +9,8 @@ Notebooks of the part on linear programming, integer programming and portfolio o
 |---|---|---|---|
 | 1–2 | **Linear programming** | all solutions included | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AmbrogioMB/AlgOpt/blob/main/Linear_programming.ipynb) |
 | 3 | **Short Term Financing** | all solutions included | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AmbrogioMB/AlgOpt/blob/main/Short_Term_Financing.ipynb) |
-| 4–5 | **Introduction to Integer Programming** | to complete | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AmbrogioMB/AlgOpt/blob/main/Introduction_to_Integer_Programming.ipynb) |
-| 6 | Portfolio Optimization | available from Lecture 6 | |
+| 4–5 | **Introduction to Integer Programming** | solutions of the exercises of Lecture 4 included | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AmbrogioMB/AlgOpt/blob/main/Introduction_to_Integer_Programming.ipynb) |
+| 6 | **Portfolio Optimization** | to complete | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AmbrogioMB/AlgOpt/blob/main/Portfolio_Optimization.ipynb) |
 
 A new notebook appears here when we start using it in class.
 The solutions of the exercises are added after we go through them in class.
